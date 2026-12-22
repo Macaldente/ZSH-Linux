@@ -8,6 +8,7 @@ Dieses Repository enthält meine `.zshrc` für Linux.
 | `.zsh_plugins.txt` | Antidote Plugin-Manifest (Ladereihenfolge wichtig) |
 | `ZSH-AUTOCOMPLETE.md` | Doku zu zsh-autocomplete, compinit-Regel und Tastenkonflikten |
 | `sudo-via-fido-pam.md` | Doku zu sudo-Bestätigung per FIDO2/U2F-Stick (`pam_u2f`), inkl. Fedora-Unterschiede |
+| `.config/ghostty/config` | Ghostty-Terminal-Konfiguration (Catppuccin Latte/Mocha, IosevkaTerm Nerd Font 14) |
 
 ## Installation auf einem zweiten Rechner
 
@@ -29,5 +30,7 @@ Dieses Repository enthält meine `.zshrc` für Linux.
    `cp .zshrc .zsh_plugins.txt ~/`
 5. `git look` installieren (zeigt, ob es in den Repos unter `~/Git` Updates vom Remote gibt):
    `mkdir -p ~/.local/bin && ln -s "$PWD/.local/bin/git-look" ~/.local/bin/git-look`
-6. ZSH neu laden:
+6. Ghostty-Config installieren (vorher ggf. bestehende sichern):
+   `mkdir -p ~/.config/ghostty && cp .config/ghostty/config ~/.config/ghostty/config`
+7. ZSH neu laden:
    `source ~/.zshrc`
